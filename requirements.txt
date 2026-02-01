@@ -1,0 +1,20 @@
+# Z_STT Dependencies
+
+# NVIDIA NeMo for Canary model
+nemo_toolkit[asr]>=2.0.0
+
+# PyTorch (NeMo will install this, but explicit for clarity)
+torch>=2.0
+
+# Audio capture
+sounddevice>=0.5
+
+# Global hotkey detection (Wayland)
+evdev>=1.7
+
+# Audio file I/O (for testing)
+soundfile>=0.12
+
+# Utilities
+numpy>=1.24
+pyyaml>=6.0

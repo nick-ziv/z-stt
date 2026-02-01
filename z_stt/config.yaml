@@ -1,0 +1,19 @@
+# Z_STT Configuration
+
+hotkey:
+  # evdev key names - hold all keys to activate push-to-talk
+  keys:
+    - KEY_LEFTCTRL
+    - KEY_LEFTMETA
+
+audio:
+  sample_rate: 16000  # Required by Canary
+  channels: 1         # Mono
+  device: null        # null = default microphone
+
+stt:
+  # Path to your local Canary .nemo file (download from HuggingFace - see README)
+  model_path: "./canary-1b-flash.nemo"
+  language: "en"
+  punctuation: true
+  use_gpu: false  # true = use GPU with CPU fallback, false = CPU only

@@ -1,0 +1,31 @@
+# Z_STT Configuration Example
+# Copy this file to config.yaml and customize for your setup
+
+hotkey:
+  # evdev key names - hold all keys to activate push-to-talk
+  # Find key names with: python -m z_stt --test-hotkey
+  keys:
+    - KEY_LEFTCTRL
+    - KEY_LEFTSHIFT
+    - KEY_SPACE
+
+audio:
+  sample_rate: 16000  # Required by Canary (do not change)
+  channels: 1         # Mono (do not change)
+  device: null        # null = default microphone, or specify device name
+
+stt:
+  # Path to your local Canary .nemo file
+  # Download from HuggingFace: https://huggingface.co/nvidia/canary-1b-flash
+  model_path: "./canary-1b-flash.nemo"
+
+  # Language code for transcription
+  language: "en"
+
+  # Enable punctuation and capitalization
+  punctuation: true
+
+  # GPU settings:
+  # - false: CPU only (slower but works on any machine)
+  # - true: Use GPU if available, fall back to CPU
+  use_gpu: false
