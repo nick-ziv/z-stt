@@ -4,6 +4,7 @@ System-wide speech-to-text dictation for Linux using NVIDIA's Canary-1B-Flash mo
 
 ## Demo
 
+https://github.com/nick-ziv/z-stt/blob/main/demo.mp4
 
 ## Features
 
@@ -23,7 +24,7 @@ System-wide speech-to-text dictation for Linux using NVIDIA's Canary-1B-Flash mo
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/z-stt.git
+git clone https://github.com/nick-ziv/z-stt.git
 cd z-stt
 
 # Run the install script
